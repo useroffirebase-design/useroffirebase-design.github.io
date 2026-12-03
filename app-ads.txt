@@ -1,5 +1,20 @@
 google.com, pub-8303139550181688, DIRECT, f08c47fec0942fa0
 tappx.com, p8a0f3df8, DIRECT, 9f375a07da0318ec
+bigo.sg,3x9fi9s9rg,DIRECT
+anzu.io,6b0c1f154ccbca1ee9632167,RESELLER
+adingo.jp, 34964, RESELLER
+thegermanemedia.com, 1057, RESELLER
+smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
+truvid.com, 2831, RESELLER
+sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
+datacygnal.io, 15361540, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
+pubnative.net, 1018439, RESELLER, d641df8625486a7b
+shinka.io, 1000065, RESELLER
+qntv.io, 72910907, RESELLER
+smaato.com, 1100060389, RESELLER, 07bcf65f187117b4
+pubx.ai, 135799867273079, RESELLER
 # CAS.ai Updated Nov 30, 2026
 OwnerDomain=cas.ai
 cas.ai, 922e6092, DIRECT
